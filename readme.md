@@ -12,7 +12,7 @@ El objetivo principal de este proyecto fue poner en práctica una amplia varieda
 
 Puedes ver el proyecto desplegado y en funcionamiento aquí:
 
-**[➡️ Ver Demo en Netlify](httpsimanes-del-proyecto/captura-yamifood.gif)**
+**[➡️ Ver Demo en Netlify](https://yamifood-restobar.netlify.app/)**
 
 ---
 
